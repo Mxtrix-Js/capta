@@ -1,0 +1,10 @@
+{
+    "notify": true,
+    "mail_imap": "mail.elitemails.xyz",
+    "notification_icon": "data/pack.ico",
+    "check_ratelimit": true,
+    "limit": 0,
+    "mailcow_api_url": "https://mail.elitemails.xyz/",
+    "mailcow_api_key": "D9B52E-B533B3-BCA5A5-C6F1AD-7476B6",
+    "mailcow_domain": "elitemails.xyz"
+}

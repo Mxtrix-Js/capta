@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+psutil
+colorama
+zendriver
+pystyle
+notify-py
